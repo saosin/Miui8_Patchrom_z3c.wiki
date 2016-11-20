@@ -42,3 +42,15 @@ Change branch to "CM13"
 Push files to "cm13" branch
 
 > git push -u origin cm13
+
+### How To Miui v8 Project
+
+## Choose Baserom & Kernel
+## make workspace
+## make firstpatch
+## make secondpatch
+## make fullota
+
+## assets
+
+## adb logcat
