@@ -1,6 +1,6 @@
 Welcome to the Miui8_Patchrom_z3c wiki!
 
-### How To Git upload Project
+## How To Git upload Project
 
 > git config --global user.email "your@email.com"
  
@@ -43,14 +43,14 @@ Push files to "cm13" branch
 
 > git push -u origin cm13
 
-### How To Miui v8 Project
+## How To Miui v8 Project
 
-## Choose Baserom & Kernel
-## make workspace
-## make firstpatch
-## make secondpatch
-## make fullota
+### Choose Baserom & Kernel
+### make workspace
+### make firstpatch
+### make secondpatch
+### make fullota
 
-## assets
+### assets
 
-## adb logcat
+### adb logcat
