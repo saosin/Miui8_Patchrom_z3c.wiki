@@ -34,10 +34,6 @@ add  remote project
 
 > git remote add origin git@github.com:saosin/Miui8_Patchrom_z3c.git
 
-> git commit -m "first commit"
-
-> git remote add origin git@github.com:saosin/Miui8_Patchrom_z3c.git
-
 Push files to "master" branch
 
 > git push -u origin master
