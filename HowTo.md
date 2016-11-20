@@ -1,5 +1,12 @@
 Welcome to the Miui8_Patchrom_z3c wiki!
 
+## Requierments
+
+Used Linux Distro "Fedora 24" for this Guide
+
+Linux CLI knowledge, dnf or apt-get knowledge, nano, vim, bash, git
+
+
 ## How To Git upload Project
 
 > git config --global user.email "your@email.com"
